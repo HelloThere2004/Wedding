@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 16px;
+    color: #1A1A1A;
+  }
+}
+
+.font-serif-formal {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 600;
+}
+
+.font-script {
+  font-family: 'Dancing Script', cursive;
+  font-weight: 700;
+}
+
+.arch-card {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+}
